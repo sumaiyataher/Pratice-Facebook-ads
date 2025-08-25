@@ -1,0 +1,645 @@
+/* **********************************************
+************** Global Css*/
+
+* {
+   
+    font-family: "Inter", sans-serif !important;
+
+
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #fff;
+}
+
+
+body {
+    background-color: #12141D;
+    font-size: 18px;
+    line-height: 28px;
+    color: #FAFAFA;
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 42px;
+    line-height: 48px;
+    font-weight: 600;
+}
+
+.cus-btn {
+    background: linear-gradient(94.25deg, #2B59FF 30%, #BB2BFF 70%);
+    border: 1px solid #FFC947;
+    font-weight: 600;
+
+}
+
+ul,
+li {
+    margin: 0;
+    padding: 0;
+} 
+
+
+/* header section css start */
+header {
+    width: 100%;
+    background-color: #12141D;
+    height: 10vh;
+    padding: 0 80px;
+    height: 20vh;
+
+}
+
+.nav-item {
+    padding-top: 10px;
+    padding-left: 35px;
+}
+
+.nav-link {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #fff !important;
+}
+
+.btn-sign {
+
+    border: 1px solid #fff;
+    border-radius: 5px;
+    color: #ffff;
+    padding: 6px 16px;
+    margin-right: 10px;
+    text-decoration: none;
+
+
+}
+
+.h-cus-btn{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.h-cus-btn a {
+   
+    padding: 12px 25px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #fff;
+    text-decoration: none;
+
+}
+
+
+
+
+
+/* banner section css start */
+
+
+
+.banner {
+    width: 100%;
+    text-align: center;
+    padding: 80px 0px;
+}
+
+.banner .inner-text h1 {
+    padding: 0 385px;
+    font-size: 60px;
+    line-height: 66px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.banner .inner-text h1 span {
+    color: #FFC947;
+    text-decoration: underline;
+}
+
+
+.banner p {
+    padding: 0 399px;
+    opacity: 70%;
+
+}
+
+.banner a {
+    padding: 12px 25px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0px 4px 60px 0px #00000014;
+}
+
+.banner .inner-text .video i {
+    color: white;
+    width: 20px;
+}
+
+
+
+
+.action-btn {
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+
+.second_para span {
+    font-size: 14px;
+    line-height: 26px;
+    color: #3f3f46;
+    margin-right: 20px;
+}
+
+
+/* branded section css start */
+.branded {
+    width: 100%;
+    padding: 60px 0px;
+
+}
+
+.branded h2 {
+    font-size: 24px;
+    line-height: 34px;
+    font-weight: 500;
+    text-align: center;
+    padding: 0 290px;
+    margin-bottom: 50px;
+
+}
+
+/* content section css code start */
+
+.content {
+    width: 100%;
+    padding: 0px 0px 60px;
+}
+
+
+.content .text-inner h2 {
+    width: 80%;
+}
+
+
+.content .text-inner p {
+    width: 76%;
+    opacity: 70%;
+    margin: 25px 0px 50px;
+
+
+
+}
+
+.content .text-inner .cont-btn a {
+    padding: 12px 25px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #ffff;
+    text-decoration: none;
+    box-shadow: 0px 4px 60px 0px #00000014;
+}
+
+
+
+/* write section css code here */
+
+.write {
+    width: 100%;
+    padding: 0px 0px 60px;
+
+}
+
+.write .text-inner h2 {
+    width: 84%;
+}
+
+
+.write .text-inner p {
+    width: 71%;
+    opacity: 70%;
+    margin: 25px 0px 50px;
+
+}
+
+.write .text-inner .wre-btn a {
+    padding: 12px 25px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0px 4px 60px 0px #00000014;
+}
+
+/* tools section css start */
+.tools {
+    width: 100%;
+    padding: 60px 0px 60px;
+    text-align: center;
+}
+
+.tools h2 {
+    padding: 0 290px;
+
+
+}
+
+.tools .t-p {
+    padding: 0 392px;
+    margin: 20px 0 40px;
+    opacity: 70%;
+
+}
+
+
+.tools .t-inner {
+    background-color: #282A37;
+    padding: 15px 20px;
+}
+
+
+.tools .t-inner .intro {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+
+
+.tools .t-inner .intro .left {
+    margin-right: 10px;
+}
+
+.tools .t-inner .intro .right {}
+
+.tools .t-inner .intro .right h6 {
+    margin-top: 5px;
+    line-height: 20px;
+    font-weight: 600;
+    /* line-height: 30px; */
+}
+
+.tools .t-inner .t-para {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    margin-left: 38px;
+    width: 85%;
+
+
+
+
+
+}
+.website{
+    width: 100%;
+    padding: 80px 0 80px;
+}
+
+.website h2{
+    text-align: center;
+}
+
+
+.client {
+    width: 100%;
+    padding: 60px 0 60px;
+    text-align: center;
+
+}
+
+.client h2 {
+    padding: 0 250px;
+}
+
+.client .c_p {
+    opacity: 70%;
+    padding: 0 420px;
+    margin: 20px 0 40px;
+}
+
+.client .c-inner {
+    background-color: #FFFFFF;
+  padding: 35px 15px;
+}
+
+
+.client .c-inner  {
+    display: flex;
+    margin-bottom: 10px;
+    text-align: left;
+} 
+
+
+
+/* .client .c-inner .intro .left {
+    margin-right: 10px;
+}
+
+.client .c-inner .intro .right {} */
+
+.client .c-inner  .designation h4 {
+    color: #000;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    /* line-height: 30px; */
+}
+
+.client .c-inner .designation p {
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    opacity: 70%;
+}
+
+.client .c-inner  .c-para {
+    width: 150%;
+    color: #000;
+}
+
+
+.package {
+    width: 100%;
+    padding: 60px 0 60px;
+
+
+}
+
+.package h2 {
+    text-align: center;
+    padding: 0 405px;
+
+}
+
+.package .pp {
+    text-align: center;
+    margin: 20px 0px 40px;
+    opacity: 70%;
+}
+
+.package .p-inner {
+    background-color: #181c2f;
+    padding: 35px 10px 20px 35px;
+    border-radius: 10px;
+}
+
+
+.package .p-inner h6 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.package .p-inner .price {
+    line-height: 100%;
+}
+
+
+
+.package .p-inner .p-team {
+    width: 87%;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 20px 0px 50px;
+}
+
+.package .p-inner h4 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+
+}
+
+
+.package .p-inner .first-para,
+.second_para,
+.third-para {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 34px;
+    letter-spacing: 0px;
+
+}
+
+
+.package .p-inner .p-btn {
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 700;
+    color: #fff;
+    border: 1px solid #12141D;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+
+}
+
+.package .p-inner .g-btn {
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 700;
+    color: #fff;
+    padding: 25px 35px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+
+}
+
+.case-study{
+    width: 100%;
+    padding: 80px 0 50px;
+    text-align: center;
+    background-color:  #2563EB;
+}
+.case-study h2{
+  color:  #18181B;
+}
+
+
+.case-study .cp{
+   color:  #18181B;
+   padding: 0 417px;
+   margin: 20px 0 40px;
+}
+
+
+.case-study .f-form {
+    width: 400px;
+    margin: 0 auto;
+   align-items: center;
+   justify-content: center;
+   position: relative;
+}
+
+
+.case-study .f-form input{
+ 
+   width: 410px;
+   height: 70px;
+   border-radius: 10px;
+   border: 1px solid #333;
+   padding-left: 10px;
+   
+
+}
+
+
+.case-study .f-form button {
+    position: absolute;
+    top: 13px;
+    right: 0px;
+    background-color: #12141D;
+    color: #fff;
+    border-radius: 10px;
+    padding: 7px 12px;
+   
+    
+}
+
+.no {
+   margin-top: 10px;
+   margin-bottom: 20px;
+}
+
+.form_para span {
+    font-size: 14px;
+    line-height: 22px;
+    color: #fff;
+  
+}
+
+
+.case-study .co-profile{
+  
+
+}
+
+.co-profile h3{
+    text-align: center;
+}
+
+.app{
+    width: 100%;
+    padding: 60px 0 60px;
+    background-color: #F3F9FD;
+}
+
+.app .a-inner h2{
+   color:  #18181B;
+
+}
+
+.app .a-inner p{
+     color:  #18181B;
+     width: 68%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* * footer css code here */
+footer {
+    width: 100%;
+    padding: 60px 0px 60px;
+
+}
+
+footer .f-inner {}
+
+
+footer .f-inner .info .fimg {
+    width: 85px;
+    margin-bottom: 20px;
+}
+
+footer .f-inner .f-title {
+
+    margin: 10px 0 20px;
+}
+
+footer .f-inner .f-title h6 {
+    font-size: 16px;
+    line-height: 28px;
+
+}
+
+footer .f-inner .list1 ul li,
+.list2 ul li,
+.list3 ul li,
+.list4 ul li {
+    font-size: 14px;
+    line-height: 44px;
+
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.bottom-footer {
+    padding: 50px 0px 20px;
+}
+
+.bottom-footer .b-inner .social-icon ul li {
+    list-style-type: none;
+    display: inline-block;
+    margin: 0 10px;
+    color: #fff;
+    width: 25px;
+    height: 25px;
+    line-height: 25px;
+  
+
+
+}
+
+.bottom-footer  
+.list5 ul li {
+    display: inline-block;
+    font-size: 13px;
+    line-height: 20px;
+    margin: 0px 10px;
+    list-style: none;
+   
+}
+
+.bottom-footer p{
+    opacity: 70%;
+}
